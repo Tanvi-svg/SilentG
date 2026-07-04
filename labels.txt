@@ -1,0 +1,5 @@
+0 Cave_Painting
+1 Cracks
+2 Moss_under_uv
+3 Moss
+4 Nothing_detected
